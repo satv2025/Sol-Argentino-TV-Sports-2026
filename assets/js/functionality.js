@@ -35,7 +35,8 @@ const CHANNEL_LOGOS = {
 
 const matches = [
     {
-        away: "No hay clásicos este año, ya pasaron"
+        away: "No hay clásicos este año, ya pasaron",
+        hora: "",
     }
 ];
 
