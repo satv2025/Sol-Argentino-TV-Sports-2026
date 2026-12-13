@@ -35,7 +35,8 @@ const CHANNEL_LOGOS = {
 
 const matches = [
     {
-        away: "No hay clásicos este año, ya pasaron",
+        away: "Oops...",
+        estadio: "No hay clásicos este año, ya pasaron",
         hora: "",
     }
 ];
@@ -46,7 +47,7 @@ const matches = [
 
 function renderCanalBadges() {
     return `
-        <div class="badge canalBadge">Transmite
+        <div class="badge canalBadge" style="display:none;">Transmite
             <img class="canalLogo" src="${CHANNEL_LOGOS.tnt}" alt="TNT Sports Premium">
             <img class="canalLogo" src="${CHANNEL_LOGOS.espn}" alt="ESPN Premium">
         </div>
@@ -99,7 +100,7 @@ function renderMatchInfo(m) {
         <div class="matchFecha">Fecha ${m.fecha ?? ""}</div>
 
         <div class="matchTitle">
-            ${m.home ?? ""} – ${m.away ?? ""}
+            ${m.away ?? ""}
         </div>
 
         <div class="matchMeta">

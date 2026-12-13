@@ -41,3 +41,36 @@ const matches = [
         day: "Domingo"
     },
 ];
+
+RENDER
+
+function renderMatchInfo(m) {
+    const esFinalizado = Boolean(m.resultadofinal);
+
+    return `
+        <div class="matchFecha">Fecha ${m.fecha ?? ""}</div>
+
+        <div class="matchTitle">
+            ${m.home ?? ""} – ${m.away ?? ""}
+        </div>
+
+        <div class="matchMeta">
+            <span class="stadium">Estadio: ${m.estadio ?? ""}</span>
+            <span>Ciudad: ${m.ciudad ?? ""}</span>
+
+            ${esFinalizado
+            ? `
+                    <span class="matchDate">Resultado final: ${m.resultadofinal}</span>
+                    <span class="badge">Finalizado</span>
+                `
+            : `
+                    <span class="matchDay">Día: ${m.day ?? ""}</span>
+                    <span class="matchDate">Fecha: ${m.date ?? ""}</span>
+                    <span class="matchTime">Hora: ${m.hora ?? "A confirmar"}</span>
+                    ${renderCanalBadges()}
+                    ${renderTransmision(m.transmision)}
+                `
+        }
+        </div>
+    `;
+}
