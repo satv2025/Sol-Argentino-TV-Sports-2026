@@ -35,24 +35,7 @@ const CHANNEL_LOGOS = {
 
 const matches = [
     {
-        img: "assets/images/racingindependiente.png",
-        fecha: "13",
-        home: "Racing",
-        away: "Independiente",
-        estadio: "Presidente Perón - El Cilindro",
-        ciudad: "Avellaneda, Provincia de Buenos Aires",
-        date: "18/10/2026",
-        day: "Domingo"
-    },
-    {
-        img: "assets/images/bocriv.png",
-        fecha: "15",
-        home: "Boca Juniors",
-        away: "River Plate",
-        estadio: "Alberto J. Armando - La Bombonera",
-        ciudad: "La Boca, Ciudad Autónoma de Buenos Aires",
-        date: "01/11/2026",
-        day: "Domingo"
+        away: "No hay clásicos este año, ya pasaron"
     }
 ];
 
