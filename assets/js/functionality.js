@@ -116,8 +116,6 @@ function renderMatchInfo(m) {
                     <span class="matchDay">Día: ${m.day ?? ""}</span>
                     <span class="matchDate">Fecha: ${m.date ?? ""}</span>
                     <span class="matchTime">Hora: ${m.hora ?? "A confirmar"}</span>
-                    ${renderCanalBadges()}
-                    ${renderTransmision(m.transmision)}
                 `
         }
         </div>
